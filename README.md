@@ -1,75 +1,71 @@
-# 👋 Привет, я Роман Лепарский (Roman Lem)
+# 👋 Привет, я Роман Лепарский
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Frontend+разработчик;Vue+3+|+TypeScript;Чистый+UI+и+логика;Открыт+к+работе" />
+</p>
+
+---
+
+## 🚀 О себе
+
+💻 Frontend-разработчик  
 🎓 Студент 4 курса МФТИ  
-💻 Frontend-разработчик | Embedded энтузиаст  
+🎯 Ищу позицию frontend разработчика  
 
 ---
 
-## 🚀 Обо мне
+## 🧠 Стек технологий
 
-- 🔭 Сейчас фокусируюсь на **Frontend-разработке и Embedded-системах**
-- 🧠 Имею сильную базу в **физике и инженерии**
-- ⚡ Интересуюсь сочетанием **веб-технологий и низкоуровневого программирования**
-- 🎯 Цель: **найти работу frontend / fullstack разработчиком**
+**Frontend:**  
+Vue 3, TypeScript, JavaScript, HTML, CSS  
 
----
-
-## 🛠 Стек технологий
-
-### 💻 Языки
-- JavaScript / TypeScript  
-- Python  
-- C / C++  
-- Verilog  
-
-### 🌐 Frontend
-- Vue 3  
-- HTML / CSS  
-
-### ⚙️ Инструменты
-- Git  
-- Vite  
-- Pinia  
-- Axios  
+**Инструменты:**  
+Vite, Pinia, Axios, Git  
 
 ---
 
-## 📂 Проекты
+## 📌 Основной проект
 
-### 🏆 «Высота»
-Система учета результатов учеников студии воздушной гимнастики и построения программ для соревнований
+### 🏆 Высота
+
+Система учета результатов учеников студии воздушной гимнастики  
+и построения программ для соревнований
+
+🔗 Репозиторий: https://github.com/roman-lem/Vysota-web-app  
+🌐 Демо: http://91.229.9.74/  
 
 **Стек:** Vue 3 + Flask  
 
-**Функционал:**
-- учет прогресса учеников  
+**Реализовано:**
+- учет и хранение данных учеников  
 - генерация программ выступлений  
-- управление данными для тренеров  
+- интерфейс для тренеров  
+- работа с API и состоянием приложения  
 
 ---
 
-## 📊 Статистика GitHub
+## 📊 GitHub статистика
 
-![stats](https://github-readme-stats.vercel.app/api?username=roman-lem&show_icons=true&theme=tokyonight)
-
-![streak](https://streak-stats.demolab.com?user=roman-lem&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=roman-lem&theme=tokyonight" />
+</p>
 
 ---
 
 ## 📫 Контакты
 
-- Telegram: https://t.me/Roman_lem  
+Telegram: https://t.me/Roman_lem  
 
 ---
 
-## ⚡ Немного обо мне
+## ⚡ Сейчас развиваюсь в
 
-Я совмещаю **физику, низкоуровневое программирование и frontend**  
-чтобы создавать системы, которые одновременно  
-**эффективны и удобны для пользователя** ⚡
+- архитектуре frontend-приложений  
+- улучшении UX/UI  
+- написании чистого и поддерживаемого кода  
 
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&lines=Frontend+Developer;Embedded+Engineer;MIPT+Student;Always+learning..." />
+  <img src="https://komarev.com/ghpvc/?username=roman-lem&color=blue" />
 </p>
